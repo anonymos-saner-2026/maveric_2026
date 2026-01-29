@@ -1,0 +1,11 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We introduced MaVERiC, a budget aware framework for multi agent verification under insider collusion. MaVERiC represents debates as typed argumentation graphs, selects claims to verify using counterfactual ROI, and repairs graph structure with topology refinement. Across benchmarks, it improves accuracy cost tradeoffs relative to strong baselines, indicating that targeted verification and structural repair are effective defenses against collusive narratives. The results suggest that robust verification benefits from reasoning about graph level impact rather than from verifying more claims.
+
+\section{Limitations and Future Work}
+\label{sec:limitations}
+
+MaVERiC depends on LLM based parsing, which can introduce systematic edge errors; refinement mitigates but does not fully eliminate parser noise. In addition, the method still requires external tools for verification, so latency and cost remain significant in large scale settings. Moreover, MaVERiC is designed for truth discovery over debate graphs and does not generate new knowledge when the debate omits critical facts. Finally, we did not implement steganographic collusion in this release, so robustness under covert coordination remains open.
+
+Future work includes improving parser calibration, expanding the toolset to specialized databases, and learning better ROI priors from data. We also plan to study steganographic collusion attacks and defenses, and to integrate more efficient approximate semantics to reduce runtime without sacrificing robustness.

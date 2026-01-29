@@ -1,0 +1,8 @@
+\subsection{Generalization Across LLM Backbones}
+\label{subsec:generalization}
+
+\input{sections/backbone_table.tex}
+
+Table~\ref{tab:backbones} reports average accuracy across datasets when swapping the debate and verification backbone. MaVERiC consistently outperforms MAD Fact and MAV or BoN MAV on both Llama and Qwen variants, and the same trend holds for GPT 4o mini. This pattern indicates that the gains come from the method design rather than from a single strong backbone.
+
+The improvement gap is stable across backbones, which suggests that the graph based selector and refinement rules transfer well to models with different reasoning styles and capacities. In practice, this means MaVERiC can be deployed with cheaper backbones while retaining a meaningful advantage over baseline families. The results also confirm that the method does not rely on a specific prompt or model idiosyncrasy to achieve its gains.

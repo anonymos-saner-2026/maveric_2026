@@ -1,0 +1,8 @@
+\subsection{Ablation Study}
+\label{subsec:ablation}
+
+Table~\ref{tab:ablation} reports ablations under the same budget, averaged across datasets. We compute AUC as the area under the accuracy versus budget curve across multiple budget settings, so it reflects anytime performance rather than a single budget point. The largest drop comes from removing ROI selection, which confirms that budget allocation is the dominant factor driving accuracy and anytime performance. Proxy only and single stage ROI also reduce performance, showing that the counterfactual stage contributes meaningful gains beyond the proxy heuristic. Replacing attack only centrality with full graph centrality further degrades results, which aligns with the intuition that support edges can inflate importance and mislead selection.
+
+Topology refinement is the second most influential component. Removing refinement or edge type corrections consistently lowers both accuracy and AUC, indicating that structural consistency matters beyond local verification. The TRUE--TRUE attack pruning ablation has a smaller but consistent impact, suggesting it is a stabilizing step rather than the primary driver.
+
+Finally, evidence gating and attacker flagging provide moderate gains, while the Python sandbox has the smallest effect. This is expected because arithmetic claims are a minority in these datasets. Overall, the ablations validate that MaVERiC gains come primarily from ROI selection and graph refinement rather than from increased spending.
