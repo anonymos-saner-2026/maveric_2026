@@ -1,8 +1,0 @@
-\subsection{Tool Usage and Cost Breakdown}
-\label{subsec:tools}
-
-\input{sections/tool_usage_table.tex}
-
-Table~\ref{tab:tool_usage} reports the average number of tool calls by type and the average budget used. The dominant pattern is that Web search drives most of the tool usage across baselines. Methods that are retrieval first, such as RAG + Verifier, spend the most on Web calls. In contrast, MaVERiC reduces Web calls while slightly increasing targeted Python usage, which is consistent with its ROI driven selection and preference for high impact verifications.
-
-The cost column shows that MaVERiC achieves the lowest average spend among the tool based methods, indicating that its gains do not rely on increased tool usage. This supports the claim that structured selection and refinement allow the system to concentrate budget on the most influential claims rather than expanding retrieval indiscriminately.

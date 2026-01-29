@@ -62,3 +62,6 @@ dist/
 .idea/
 .vscode/
 maveric_ijcai/src/data/*.jsonl
+
+# Paper
+paper/

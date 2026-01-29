@@ -1,5 +1,0 @@
-The main table~\ref{tab:main_compact} shows a consistent pattern: aggregation-only methods, and tool-using methods without structure, remain brittle under correlated errors. In contrast, graph-aware selection and topology refinement tend to improve accuracy under the same budget constraint. This suggests that the key benefit is not more verification, but better targeting of high-impact claims and limiting the effect of misleading support.
-
-Across baseline classes, tool access alone is often insufficient when collusion forms reinforcing subgraphs. Retrieval-first or sequential verification can spend budget on low-leverage claims, whereas influence-aware selection yields a better accuracy--cost trade-off by prioritizing checks that are more likely to change the global decision.
-
-Overall, the results are consistent with MaVERiC's design: coordinated ROI-based selection and conservative refinement can improve robustness without increasing tool usage, while also reducing the impact of parser noise across benchmarks.
